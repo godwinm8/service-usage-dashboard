@@ -15,6 +15,10 @@ The dashboard summarizes daily service usage and lets you filter the data by ser
 - Loading, empty, and API error states.
 - REST API with health, usage, services, and summary endpoints.
 
+## Dashboard Preview
+
+![Service Usage Dashboard preview](dashboard-preview.png)
+
 ## 3. Technologies Used
 
 - **Backend:** Node.js, Express, TypeScript
@@ -48,7 +52,7 @@ The dashboard summarizes daily service usage and lets you filter the data by ser
 
 Use a current Node.js and npm installation. From the project root, install the root tooling and workspace dependencies:
 
-```powershell
+```bash
 npm install
 ```
 
@@ -58,7 +62,7 @@ The original `service-usage.json` file must remain in the project root. The back
 
 From the project root, start both the backend and frontend with:
 
-```powershell
+```bash
 npm run dev
 ```
 
@@ -68,13 +72,13 @@ The backend listens on `http://localhost:3001`. Vite serves the frontend at `htt
 
 Build both the backend and frontend:
 
-```powershell
+```bash
 npm run build
 ```
 
 Run the backend data-cleaning and summary tests:
 
-```powershell
+```bash
 npm test
 ```
 
