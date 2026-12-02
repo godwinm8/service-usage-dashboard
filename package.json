@@ -9,7 +9,8 @@
   "scripts": {
     "dev": "concurrently --kill-others --names API,WEB --prefix-colors blue,green \"npm run dev --workspace=service-usage-api\" \"npm run dev --workspace=service-usage-dashboard-client\"",
     "build": "npm run build --workspace=service-usage-api && npm run build --workspace=service-usage-dashboard-client",
-    "test": "npm run test --workspace=service-usage-api"
+    "test": "npm run test --workspace=service-usage-api",
+    "start": "npm run start --workspace=service-usage-api"
   },
   "devDependencies": {
     "concurrently": "^9.2.1"

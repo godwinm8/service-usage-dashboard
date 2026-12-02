@@ -9,7 +9,7 @@ async function start(): Promise<void> {
   const cleanedData = cleanUsageData(originalRecords);
   const app = createApp(cleanedData);
 
-  app.listen(port, () => {
+  app.listen(port, "0.0.0.0", () => {
     console.log(`Service usage API listening on http://localhost:${port}`);
   });
 }
